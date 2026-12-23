@@ -1,0 +1,1 @@
+[{"relation":["delegate_permission/common.handle_all_urls","delegate_permission/common.use_as_origin"],"target":{"namespace":"android_app","package_name":"io.github.cpisgod.allinone","sha256_cert_fingerprints":["A3:BC:DF:BC:BF:1C:58:17:90:56:44:3D:48:A3:9D:54:25:E6:2E:E0:75:94:D6:14:00:C8:D8:91:71:F7:BE:6D"]}}]

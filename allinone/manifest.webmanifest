@@ -1,0 +1,3 @@
+{"id":"/allinone/","name":"올인원","short_name":"올인원","description":"혼자 쓰는 캘린더와 할일 앱","lang":"ko","start_url":"./#cal","scope":"./","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}],
+"shortcuts":[{"name":"일정 추가","url":"./#new-event"},{"name":"할일 추가","url":"./#new-todo"}]}
